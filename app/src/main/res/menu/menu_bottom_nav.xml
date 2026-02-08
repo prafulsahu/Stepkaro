@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/homeNewFragment"
+        android:icon="@drawable/ic_home"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/categoryAllFragment"
+        android:icon="@drawable/categories"
+        android:title="Category" />
+    <item
+        android:id="@+id/reelsFragment2"
+        android:icon="@drawable/ic_reels"
+        android:title="Stories" />
+    <item
+        android:id="@+id/cartFragment"
+        android:icon="@drawable/ic_cartt"
+        android:title="Cart" />
+    <item
+        android:id="@+id/profileFragment2"
+        android:icon="@drawable/ic_profile"
+        android:title="Profile" />
+</menu>

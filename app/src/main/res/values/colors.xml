@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorTransparent">#00FFFFFF</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="black">#FF000000</color>
+    <color name="text_color">#393737</color>
+    <color name="white">#FFFFFF</color>
+    <color name="white_30">#1AFFFFFF</color>
+    <color name="blue_main">#0D66FF</color>
+    <color name="yellow_main">#FBC02D</color>
+    <color name="red">#DA1D1D</color>
+    <color name="gray_plan_color">#FF868686</color>
+
+    <color name="green_500">#8BC34A</color>
+    <color name="green_700">#689F38</color>
+    <color name="black_30">#4D000000</color>
+    <color name="black_10">#1A000000</color>
+
+<!--    <color name="client_color">#FF5139</color>-->
+    <color name="client_color">#6A2D79</color>
+    <color name="client_color_15_opacity">#260D66FF</color>
+
+    <color name="grey_f9">#F9F9F9</color>
+    <color name="grey_f6">#F6F6F6</color>
+    <color name="grey">#9E9E9E</color>
+    <color name="green_prep">#3343A047</color>
+    <color name="black_50">#80000000</color>
+    <color name="gray80">#656565</color>
+
+    <color name="edittext_hint">#B9BDC1</color>
+    <color name="order_background">#F5F4F4</color>
+    <color name="reorder_background">#60A979</color>
+    <color name="divider">#D9D9D9</color>
+    <color name="gray_plan_bg">#FFEFEFEF</color>
+    <color name="earning">#6FF4A9</color>
+    <color name="reviewCardColor">#C6FF0C</color>
+
+
+
+    <color name="testing">#30B154</color>
+    <color name="offWhite">#fafafa</color>
+    <color name="coupon_inactive">#D6DCE7</color>
+    <color name="coupon_active">#DFEAED</color>
+</resources>

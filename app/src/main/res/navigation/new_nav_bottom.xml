@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/new_nav_bottom"
+    app:startDestination="@id/homeNewFragment">
+
+    <fragment
+        android:id="@+id/homeNewFragment"
+        android:name="com.socialsellers.stepkaro.frags.HomeNewFragment"
+        android:label="fragment_home_new"
+        tools:layout="@layout/fragment_home_new" >
+        <action
+            android:id="@+id/action_homeNewFragment_to_categoryAllFragment"
+            app:destination="@id/categoryAllFragment" />
+
+        <action
+            android:id="@+id/action_homeNewFragment_to_searchFragment"
+            app:destination="@id/searchFragment" />
+        <action
+            android:id="@+id/action_homeNewFragment_to_wishlistFragment"
+            app:destination="@id/wishListFragment2" />
+
+        <action
+            android:id="@+id/action_homeNewFragment_to_cartFragment"
+            app:destination="@id/cartFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/categoryAllFragment"
+        android:name="com.socialsellers.stepkaro.frags.CategoryAllFragment"
+        android:label="fragment_search"
+        tools:layout="@layout/fragment_category_all" />
+    <fragment
+        android:id="@+id/wishListFragment2"
+        android:name="com.socialsellers.stepkaro.frags.WishListFragment"
+        android:label="fragment_wish_list"
+        tools:layout="@layout/fragment_wish_list" />
+    <fragment
+        android:id="@+id/profileFragment2"
+        android:name="com.socialsellers.stepkaro.frags.ProfileFragment"
+        android:label="fragment_profile"
+        tools:layout="@layout/fragment_profile" />
+    <fragment
+        android:id="@+id/reelsFragment2"
+        android:name="com.socialsellers.stepkaro.frags.ReelsFragment"
+        android:label="ReelsFragment" />
+    <fragment
+        android:id="@+id/searchFragment"
+        android:name="com.socialsellers.stepkaro.frags.SearchFragment"
+        android:label="Search"
+        tools:layout="@layout/fragment_search" />
+</navigation>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cardBanner"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/_150sdp"
+    android:clickable="true"
+    app:cardCornerRadius="0dp"
+    app:cardElevation="1dp"
+    app:cardUseCompatPadding="false">
+    <!--    app:cardUseCompatPadding="true"-->
+    <!--    app:cardCornerRadius="@dimen/home_corner_radius"-->
+    <!--    android:layout_width="@dimen/_260sdp"-->
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/client_color"
+        android:backgroundTint="@color/client_color_15_opacity"
+        android:contentDescription="@string/banner"
+        android:scaleType="centerCrop"
+        android:src="@mipmap/ic_launcher" />
+
+    <FrameLayout
+        android:id="@+id/gradient"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/black_gradient_10"
+        android:contentDescription="@string/banner"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/bannerDetail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center|bottom"
+        android:foregroundGravity="center"
+        android:gravity="center"
+        android:maxLines="3"
+        android:padding="14dp"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:textSize="16sp" />
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,15 @@
+<!-- res/drawable/circular_shape.xml -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <path
+        android:fillColor="@color/client_color"
+        android:pathData="M50,50 m0,-46 a46,46 0 1,1 0,92 a46,46 0 1,1 0,-92"
+        android:strokeWidth="8"
+        android:strokeColor="@color/client_color"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeMiterLimit="10" />
+</vector>

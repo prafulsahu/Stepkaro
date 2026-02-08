@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+    <style name="Theme.SSReseller" parent="Theme.MaterialComponents.Light.NoActionBar">
+
+        <item name="bottomSheetDialogTheme">@style/MyBottomSheet</item>
+
+        <item name="android:forceDarkAllowed">false</item>
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/client_color</item>
+        <item name="colorPrimaryVariant">@color/white</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="backgroundColor">@color/offWhite</item>
+
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/black</item>
+        <item name="colorSecondaryVariant">@color/black</item>
+        <item name="colorOnSecondary">@color/black</item>
+
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">@color/client_color</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <!-- Customize your theme here. -->
+
+        <!-- Global Text color. -->
+        <item name="android:textColor">@color/text_color</item>
+
+        <!-- Global Background color. -->
+        <item name="android:windowBackground">@color/white</item>
+
+        <!-- Global Font Family. -->
+        <item name="android:fontFamily">@font/poppins_family</item>
+
+
+    </style>
+
+
+    <style name="circle">
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/offWhite"
+    android:orientation="vertical"
+    tools:context=".frags.HomeNewFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+        <com.google.android.material.appbar.AppBarLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fitsSystemWindows="true"
+            android:background="@color/client_color">
+
+            <LinearLayout
+                android:background="?colorPrimary"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="10dp">
+
+                <ImageView
+                    android:paddingHorizontal="14dp"
+                    android:id="@+id/backbtn"
+                    android:layout_width="40dp"
+                    app:tint="?colorOnPrimary"
+                    android:layout_height="match_parent"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:clickable="true"
+                    android:src="@drawable/ic_back" />
+
+                <TextView
+                    style="@style/NavHeading"
+                    android:layout_width="0dp"
+                    android:id="@+id/categoryName"
+                    android:textColor="?colorOnPrimary"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Terms &amp; Conditions"
+                    android:textAlignment="center" />
+
+                <ImageView
+                    android:visibility="invisible"
+                    android:paddingHorizontal="14dp"
+                    android:layout_width="40dp"
+                    app:tint="@color/client_color"
+                    android:layout_height="match_parent"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:clickable="true"
+                    android:src="@drawable/ic_back" />
+
+            </LinearLayout>
+        </com.google.android.material.appbar.AppBarLayout>
+    <!-- WebView for Terms & Conditions -->
+    <WebView
+        android:id="@+id/webView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+</LinearLayout>
+</FrameLayout>

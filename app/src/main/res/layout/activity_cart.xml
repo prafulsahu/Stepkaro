@@ -1,0 +1,685 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/offWhite"
+    android:orientation="vertical"
+    tools:context=".activity.cart.CartActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fitsSystemWindows="true"
+        android:orientation="vertical">
+
+        <com.google.android.material.appbar.AppBarLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fitsSystemWindows="true"
+            android:background="@color/client_color">
+
+            <LinearLayout
+                android:background="?colorPrimary"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="10dp">
+
+                <ImageView
+                    android:paddingHorizontal="14dp"
+                    android:id="@+id/backbtn"
+                    android:layout_width="40dp"
+                    app:tint="?colorOnPrimary"
+                    android:visibility="visible"
+                    android:layout_height="match_parent"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:clickable="true"
+                    android:src="@drawable/ic_back" />
+
+                <TextView
+                    style="@style/NavHeading"
+                    android:layout_width="0dp"
+                    android:textColor="?colorOnPrimary"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Cart"
+                    android:textAlignment="center" />
+
+                <ImageView
+                    android:id="@+id/clearAllBtn"
+                    android:layout_width="40dp"
+                    android:layout_height="match_parent"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:clickable="true"
+                    android:paddingHorizontal="8dp"
+                    android:src="@drawable/ic_delete_outlined"
+                    app:tint="?colorOnPrimary" />
+
+            </LinearLayout>
+        </com.google.android.material.appbar.AppBarLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#1A000000" />
+
+    <ProgressBar
+        android:id="@+id/cartLoading"
+        style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:indeterminate="true" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/cartInfo"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        tools:visibility="visible">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/offWhite"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/totalCartItems"
+                    style="@style/H2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@color/colorTransparent"
+                    android:paddingHorizontal="12dp"
+                    android:paddingVertical="12dp"
+                    android:text="2 Items" />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/cartItemsRV"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:nestedScrollingEnabled="false"
+                    app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                    tools:itemCount="2"
+                    tools:listitem="@layout/cart_item" />
+
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:paddingHorizontal="10dp"
+                    android:text="Payment Method"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <com.google.android.material.button.MaterialButtonToggleGroup
+                    android:id="@+id/toggleButtonGroup"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:paddingHorizontal="10dp"
+                    app:singleSelection="true">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/prepaidBtn"
+                        style="?attr/materialButtonOutlinedStyle"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Prepaid"
+                        android:textAllCaps="false"
+                        android:textSize="10sp"
+                        app:backgroundTint="@color/white"
+                        app:iconSize="20dp"
+                        app:iconTint="@null" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/codBtn"
+                        style="?attr/materialButtonOutlinedStyle"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Cod"
+                        android:visibility="visible"
+                        android:textAllCaps="false"
+                        android:textSize="10sp"
+                        app:backgroundTint="@color/white"
+                        app:iconSize="20dp"
+                        app:iconTint="@null" />
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/walletBtn"
+                        style="?attr/materialButtonOutlinedStyle"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Wallet"
+                        android:textAllCaps="false"
+                        android:textSize="10sp"
+                        app:backgroundTint="@color/white"
+                        app:iconSize="18dp"
+                        app:iconTint="@null" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/QRBtn"
+                        style="?attr/materialButtonOutlinedStyle"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="QR"
+                        android:textAllCaps="false"
+                        android:textSize="10sp"
+                        app:backgroundTint="@color/white"
+                        app:iconSize="18dp"
+                        app:iconTint="@null" />
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/bankDetails"
+                        style="?attr/materialButtonOutlinedStyle"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Bank"
+                        android:textAllCaps="false"
+                        android:textSize="10sp"
+                        app:backgroundTint="@color/white"
+                        app:iconSize="18dp"
+                        app:iconTint="@null" />
+                </com.google.android.material.button.MaterialButtonToggleGroup>
+
+
+                <!--            <RadioGroup-->
+                <!--                android:id="@+id/paymentModeRadioGroup"-->
+                <!--                android:layout_width="match_parent"-->
+                <!--                android:layout_height="wrap_content"-->
+                <!--                android:paddingHorizontal="20dp">-->
+
+                <!--                <RadioButton-->
+                <!--                    android:id="@+id/prepaidRadio"-->
+                <!--                    android:layout_width="match_parent"-->
+                <!--                    android:layout_height="wrap_content"-->
+                <!--                    android:text="Prepaid (UPI, Card, Net Banking ,etc . . .)"-->
+                <!--                    android:textSize="12sp" />-->
+
+                <!--                <RadioButton-->
+                <!--                    android:id="@+id/codRadio"-->
+                <!--                    android:layout_width="match_parent"-->
+                <!--                    android:layout_height="wrap_content"-->
+                <!--                    android:text="Cash On Delivery"-->
+                <!--                    android:textSize="12sp" />-->
+
+                <!--            </RadioGroup>-->
+
+                <LinearLayout
+                    android:id="@+id/sumCard"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="4dp"
+                    android:layout_marginTop="12dp"
+                    android:elevation="4dp"
+                    android:orientation="vertical">
+
+                    <TableLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <TableRow
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="12dp"
+                            android:paddingHorizontal="15dp">
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="3"
+                                android:text="Product Amount"
+                                android:textColor="@color/black_50"
+                                android:textSize="12sp" />
+
+                            <TextView
+                                android:id="@+id/subTotalAmount"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="end"
+                                android:text="₹ 4804.00"
+                                android:textColor="@color/black_50"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+                        </TableRow>
+
+                        <TableRow
+                            android:id="@+id/couponRow"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="10dp"
+                            android:paddingHorizontal="15dp">
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="3"
+                                android:text="Applied Coupon"
+                                android:textColor="@color/black_50"
+                                android:textSize="12sp" />
+
+                            <TextView
+                                android:id="@+id/totalCouponApplied"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="end"
+                                android:text="- ₹ 0.0"
+                                android:textColor="@color/black_50"
+                                android:textSize="12sp" />
+                        </TableRow>
+
+                        <TableRow
+                            android:id="@+id/marginRow"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="10dp"
+                            android:paddingHorizontal="15dp">
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="3"
+                                android:text="Total Margin"
+                                android:textColor="@color/black_50"
+                                android:textSize="12sp" />
+
+                            <TextView
+                                android:id="@+id/totalMarginAmount"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="end"
+                                android:text="₹ 4804.00"
+                                android:textColor="@color/client_color"
+                                android:textSize="12sp" />
+                        </TableRow>
+
+                        <TableRow
+                            android:id="@+id/codPrepaidRow"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="8dp"
+                            android:paddingHorizontal="15dp">
+
+                            <TextView
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="3"
+                                android:text="COD Prepaid Amount"
+                                android:textColor="@color/black_50"
+                                android:textSize="12sp" />
+
+                            <TextView
+                                android:id="@+id/codPrepaidAmount"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="end"
+                                android:text="₹ 4804.00"
+                                android:textColor="@color/black_50"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+                        </TableRow>
+
+                        <TableRow
+                            android:id="@+id/shippingRow"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="8dp"
+                            android:paddingHorizontal="15dp">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="Shipping Charges"
+                                android:textColor="@color/black_50"
+                                android:textSize="12sp" />
+
+                            <TextView
+                                android:id="@+id/shippingAmount"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="end"
+                                android:text="₹ 4804.00"
+                                android:textColor="@color/black_50"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+                        </TableRow>
+
+                        <TableRow
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginTop="8dp">
+
+                            <View
+                                android:layout_width="match_parent"
+                                android:layout_height="1dp"
+                                android:layout_weight="1"
+                                android:background="#DDDADA" />
+
+                        </TableRow>
+
+                        <TableRow
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:paddingHorizontal="15dp"
+                            android:paddingVertical="10dp">
+
+                            <TextView
+                                style="@style/H2"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="Total Amount"
+                                android:textColor="@color/client_color"
+                                android:textSize="14sp" />
+
+                            <TextView
+                                android:id="@+id/totalAmount"
+                                style="@style/H2"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="₹ 4804.00"
+                                android:textColor="@color/client_color"
+                                android:textSize="14sp" />
+                        </TableRow>
+
+                    </TableLayout>
+
+                </LinearLayout>
+
+
+                <TextView
+                    android:id="@+id/txtNoCodItem"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="10dp"
+                    android:layout_marginTop="12dp"
+                    android:gravity="center"
+                    android:text="COD is not available in this product."
+                    android:textColor="@color/red"
+                    android:textSize="15sp"
+                    android:visibility="invisible" />
+
+                <LinearLayout
+                    android:layout_gravity="center_horizontal"
+                    android:visibility="gone"
+                    android:id="@+id/bankDetailsLayout"
+                    android:gravity="center_vertical"
+                    android:layout_marginStart="8dp"
+                    android:orientation="vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+                    <ImageView
+                        android:id="@+id/qrCode"
+                        android:layout_gravity="center"
+                        android:src="@drawable/dummy_image"
+                        android:layout_width="200dp"
+                        android:layout_height="200dp"/>
+                    <LinearLayout
+                        android:id="@+id/bankDetail"
+                        android:layout_marginTop="16dp"
+                        android:layout_marginStart="8dp"
+                        android:orientation="vertical"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content">
+                        <TextView
+                            android:textSize="16sp"
+                            android:textStyle="bold"
+                            android:text="Bank Details"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"/>
+
+                        <TextView
+                            android:id="@+id/tvBankNumber"
+                            android:textSize="14sp"
+                            android:text="BANK NAME"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"/>
+                        <TextView
+                            android:id="@+id/tvAccountNumber"
+                            android:textSize="14sp"
+                            android:text="ACCOUNT NUMBER"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"/>
+                        <TextView
+                            android:id="@+id/tvAccountHolderName"
+                            android:textSize="14sp"
+                            android:text="AC HOLDER NAME"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"/>
+
+                        <TextView
+                            android:id="@+id/tvIFSC"
+                            android:textSize="14sp"
+                            android:text="IFSC CODE"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"/>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/layoutUpload"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:layout_marginTop="24dp"
+                        android:background="@drawable/rounded_edittext"
+                        android:padding="12dp">
+
+                        <ImageView
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:src="@android:drawable/ic_menu_upload"
+                            app:tint="?attr/colorPrimary"
+                            android:contentDescription="Upload icon" />
+
+                        <TextView
+                            android:id="@+id/tvUpload"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Payment Screenshot"
+                            android:textSize="16sp"
+                            android:textColor="#333333"
+                            android:paddingStart="12dp"/>
+
+                        <com.google.android.material.button.MaterialButton
+                            android:layout_width="wrap_content"
+                            android:layout_height="40dp"
+                            android:fontFamily="@font/gilroy_regular"
+                            android:id="@+id/btnChooseFile"
+                            android:text="Choose File"
+                            android:textAllCaps="false"
+                            android:textColor="@color/white"/>
+                    </LinearLayout>
+
+                    <com.google.android.material.button.MaterialButton
+                        android:layout_gravity="center"
+                        android:id="@+id/btnUploadFile"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Upload Image"
+                        android:textAllCaps="false"
+                        android:layout_marginTop="12dp"
+                        android:backgroundTint="?attr/colorPrimary"
+                        android:textColor="@android:color/white"/>
+
+                    <LinearLayout
+                        android:id="@+id/bankInstruction"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Instructions:"
+                            android:textStyle="bold"
+                            android:textSize="15sp"
+                            android:textColor="#000000" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:text="• Transfer the amount to the bank account details mentioned above"
+                            android:textColor="#003399"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="• Upload the transaction screenshot or receipt"
+                            android:textColor="#003399"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="• Your order will be confirmed after verification"
+                            android:textColor="#003399"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="• Please keep the transaction reference number for reference"
+                            android:textColor="#003399"
+                            android:textSize="14sp" />
+
+                    </LinearLayout>
+                    <LinearLayout
+                        android:id="@+id/qrCodeInstructions"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <!-- Title -->
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Instructions:"
+                            android:textStyle="bold"
+                            android:textSize="15sp"
+                            android:textColor="#000000" />
+
+                        <!-- Bullet points -->
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:text="• Scan the QR code using any UPI app (PhonePe, Google Pay, Paytm, etc.)"
+                            android:textColor="#003399"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="• Complete the payment"
+                            android:textColor="#003399"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="• Upload the payment receipt screenshot"
+                            android:textColor="#003399"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="• Your order will be confirmed after verification"
+                            android:textColor="#003399"
+                            android:textSize="14sp" />
+
+                    </LinearLayout>
+
+
+                </LinearLayout>
+
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+
+        <LinearLayout
+            android:id="@+id/emptyCartLayout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:visibility="gone"
+            tools:visibility="gone">
+
+
+            <ImageView
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:src="@drawable/vector_not_found" />
+
+            <TextView
+                android:id="@+id/errorMsg"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="25dp"
+                android:layout_marginTop="8dp"
+                android:paddingHorizontal="40dp"
+                android:text="Looks like your cart is empty."
+                android:textAlignment="center"
+                android:textColor="@color/black_30"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:elevation="4dp"
+        android:padding="12dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/checkOutCardBtn"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="5dp"
+            android:layout_weight="1"
+            android:paddingVertical="12dp"
+            android:singleLine="true"
+            android:text="Procced To Checkout"
+            android:textAlignment="textStart"
+            android:textAllCaps="false"
+            android:textSize="14sp"
+            app:cornerRadius="8dp"
+            app:icon="@drawable/baseline_arrow_forward_ios_24"
+            app:iconGravity="end"
+            app:iconSize="20dp" />
+    </LinearLayout>
+
+</LinearLayout>
+</FrameLayout>

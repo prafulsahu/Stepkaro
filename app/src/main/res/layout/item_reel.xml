@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- YouTube Player View -->
+    <com.pierfrancescosoffritti.androidyoutubeplayer.core.player.views.YouTubePlayerView
+        android:id="@+id/youtubePlayerView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Circular Show Product Button (Bottom Left) -->
+    <ImageButton
+        android:id="@+id/showProductButton"
+        android:layout_width="45dp"
+        android:layout_height="45dp"
+        android:layout_gravity="bottom|start"
+        android:layout_marginLeft="12dp"
+        android:layout_marginBottom="85dp"
+        android:padding="12dp"
+        android:background="@drawable/rounded_button"
+        android:scaleType="centerInside"
+        android:src="@drawable/bag"
+        app:tint="@android:color/black" />
+
+
+</FrameLayout>

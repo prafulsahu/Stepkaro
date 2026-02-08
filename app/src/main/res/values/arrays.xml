@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="quantity_options">
+        <item> 1 Qty </item>
+        <item> 5 Qty </item>
+        <item> 10 Qty </item>
+        <item> 50 Qty </item>
+        <item> 100 Qty </item>
+    </string-array>
+</resources>

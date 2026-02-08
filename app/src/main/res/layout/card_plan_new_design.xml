@@ -1,0 +1,77 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:background="@drawable/white_corner_radius"
+    android:layout_height="wrap_content"
+    android:padding="10dp">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:orientation="horizontal"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/gray_plan_color"
+                android:textSize="@dimen/_12ssp"
+                tools:text="Silver" />
+
+            <View
+                android:layout_width="@dimen/_40sdp"
+                android:layout_height="2dp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/cost"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:fallbackLineSpacing="false"
+            android:lineHeight="@dimen/_12ssp"
+            android:lineSpacingExtra="0dp"
+            android:textColor="@color/text_color"
+            android:textSize="@dimen/_16ssp"
+            android:maxLines="1"
+            android:textStyle="bold"
+            tools:text="$ 300" />
+
+        <TextView
+            android:id="@+id/duration"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/gray_plan_color"
+            android:textSize="@dimen/_8ssp"
+            tools:text="per month" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buy_button"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/_36sdp"
+            android:backgroundTint="@color/client_color"
+            android:textAllCaps="false"
+            android:paddingHorizontal="@dimen/_10sdp"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_12ssp"
+            android:textStyle="bold"
+            app:cornerRadius="@dimen/_18sdp"
+            android:text="Buy" />
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/info"
+        android:clickable="true"
+        android:focusable="true"
+        android:layout_width="@dimen/_20sdp"
+        android:layout_height="@dimen/_20sdp"
+        android:layout_gravity="end|top"
+        android:src="@drawable/ic_info_outline_black_24dp"
+        app:tint="@color/client_color" />
+</FrameLayout>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <View
+        android:id="@+id/line"
+        android:layout_width="@dimen/_1sdp"
+        android:layout_height="@dimen/_40sdp"
+        android:layout_marginTop="@dimen/_minus8sdp"
+        android:layout_marginEnd="@dimen/_5sdp"
+        android:background="@drawable/demo_line"
+        android:backgroundTint="@color/client_color"
+        app:layout_constraintStart_toStartOf="@+id/radioBtn"
+        app:layout_constraintEnd_toEndOf="@+id/radioBtn"
+        app:layout_constraintTop_toBottomOf="@+id/radioBtn"/>
+
+    <androidx.appcompat.widget.AppCompatRadioButton
+        android:id="@+id/radioBtn"
+        android:layout_width="@dimen/_30sdp"
+        android:layout_height="@dimen/_30sdp"
+        android:layout_marginTop="@dimen/_minus8sdp"
+        android:theme="@style/radioApp"
+        app:useMaterialThemeColors="false"
+        android:checked="true"
+        android:clickable="false"
+        android:focusable="false"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <TextView
+        android:id="@+id/txtOrderStatus"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/_11ssp"
+        android:textColor="@color/black"
+        android:maxLines="1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/radioBtn"
+        app:layout_constraintBottom_toBottomOf="@+id/radioBtn"
+        app:layout_constraintStart_toEndOf="@+id/radioBtn"/>
+
+    <TextView
+        android:id="@+id/txtLocation"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:layout_marginTop="@dimen/_2sdp"
+        android:textSize="@dimen/_9ssp"
+        android:textColor="@color/edittext_hint"
+        app:layout_constraintTop_toBottomOf="@+id/txtOrderStatus"
+        app:layout_constraintStart_toStartOf="@+id/txtOrderStatus"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <TextView
+        android:id="@+id/txtDate"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:textSize="@dimen/_9ssp"
+        android:textColor="@color/edittext_hint"
+        app:layout_constraintTop_toBottomOf="@+id/txtLocation"
+        app:layout_constraintStart_toStartOf="@+id/txtLocation"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

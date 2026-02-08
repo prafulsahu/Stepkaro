@@ -1,0 +1,25 @@
+# Gradle
+.gradle
+build/
+
+# Local config
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+
+# APK files
+*.apk
+*.ap_
+
+# Release folders
+app/release/
+
+# Logs
+*.log
+
+# Generated files
+captures/
+.externalNativeBuild/
+.cxx/

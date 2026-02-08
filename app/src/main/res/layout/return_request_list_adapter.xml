@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="@dimen/_12sdp"
+    android:layout_marginVertical="@dimen/_5sdp"
+    app:cardBackgroundColor="@color/white"
+    app:cardElevation="@dimen/_2sdp"
+    app:cardCornerRadius="@dimen/_5sdp"
+    android:id="@+id/mainCard"
+    android:foreground="?android:attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="@dimen/_8sdp">
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/imvPhoto"
+            android:layout_width="@dimen/_70sdp"
+            android:layout_height="@dimen/_70sdp"
+            android:scaleType="fitXY"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.App.CornerSize5Percent"/>
+
+        <TextView
+            android:id="@+id/txtOrderId"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_4sdp"
+            android:layout_marginStart="@dimen/_8sdp"
+            android:textSize="@dimen/_10ssp"
+            android:textColor="@color/client_color"
+            android:maxLines="1"
+            app:layout_constraintEnd_toStartOf="@+id/txtDate"
+            app:layout_constraintTop_toTopOf="@+id/imvPhoto"
+            app:layout_constraintStart_toEndOf="@+id/imvPhoto"/>
+
+        <TextView
+            android:id="@+id/txtDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/_8ssp"
+            android:textColor="@color/black"
+            app:layout_constraintTop_toTopOf="@+id/txtOrderId"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <TextView
+            android:id="@+id/txtName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_2sdp"
+            android:textSize="@dimen/_12ssp"
+            android:fontFamily="@font/gilroy_bold"
+            android:textColor="@color/black"
+            android:maxLines="1"
+            app:layout_constraintTop_toBottomOf="@+id/txtOrderId"
+            app:layout_constraintEnd_toStartOf="@+id/txtPrice"
+            app:layout_constraintStart_toStartOf="@+id/txtOrderId"/>
+
+        <TextView
+            android:id="@+id/txtPrice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/_13ssp"
+            android:fontFamily="@font/gilroy_bold"
+            android:textColor="@color/black"
+            app:layout_constraintTop_toTopOf="@+id/txtName"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <TextView
+            android:id="@+id/txtVariant"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_2sdp"
+            android:textSize="@dimen/_9ssp"
+            android:textColor="@color/edittext_hint"
+            android:text="Variant"
+            app:layout_constraintTop_toBottomOf="@+id/txtName"
+            app:layout_constraintStart_toStartOf="@+id/txtName"/>
+
+        <TextView
+            android:id="@+id/txtVariantValue"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_2sdp"
+            android:textSize="@dimen/_10ssp"
+            android:textColor="@color/black"
+            android:maxLines="1"
+            app:layout_constraintEnd_toStartOf="@+id/txtStatus"
+            app:layout_constraintTop_toTopOf="@+id/txtVariant"
+            app:layout_constraintBottom_toBottomOf="@+id/txtVariant"
+            app:layout_constraintStart_toEndOf="@+id/txtVariant"/>
+
+        <TextView
+            android:id="@+id/txtStatus"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/_10ssp"
+            android:textColor="@color/client_color"
+            android:fontFamily="@font/gilroy_bold"
+            app:layout_constraintTop_toBottomOf="@+id/txtPrice"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <TextView
+            android:id="@+id/txtQuantity"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_2sdp"
+            android:textSize="@dimen/_9ssp"
+            android:textColor="@color/edittext_hint"
+            android:text="Quantity"
+            app:layout_constraintTop_toBottomOf="@+id/txtVariant"
+            app:layout_constraintStart_toStartOf="@+id/txtVariant"/>
+
+        <TextView
+            android:id="@+id/txtQuantityValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_2sdp"
+            android:textSize="@dimen/_10ssp"
+            android:textColor="@color/black"
+            android:maxLines="1"
+            app:layout_constraintTop_toTopOf="@+id/txtQuantity"
+            app:layout_constraintBottom_toBottomOf="@+id/txtQuantity"
+            app:layout_constraintStart_toEndOf="@+id/txtQuantity"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>

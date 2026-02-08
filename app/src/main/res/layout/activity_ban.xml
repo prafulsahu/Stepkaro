@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?colorPrimary"
+    android:gravity="center"
+    android:orientation="vertical"
+    tools:context=".activity.globals.BanActivity">
+
+    <com.google.android.material.card.MaterialCardView
+        app:cardCornerRadius="16dp"
+        android:layout_width="130dp"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:paddingBottom="12dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <ImageView
+                android:padding="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="130dp"
+                android:src="@drawable/ic_baseline_no_accounts_24"
+                app:tint="?colorPrimary" />
+
+            <TextView
+                android:textColor="?colorPrimary"
+                android:letterSpacing="0.2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="BANNED"
+                android:textSize="18sp"
+                android:textAlignment="center"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer-array name="initial_price_values">
+        <item>0</item> <!-- Minimum value -->
+        <item>10000</item> <!-- Maximum value -->
+    </integer-array>
+</resources>

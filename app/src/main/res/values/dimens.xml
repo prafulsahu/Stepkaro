@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="home_product_spacing">4dp</dimen>
+    <dimen name="home_horizontal_padding">0dp</dimen>
+    <dimen name="home_horizontal_padding1">12dp</dimen>
+    <dimen name="home_horizontal_padding_half">5dp</dimen>
+    <dimen name="home_corner_radius">6dp</dimen>
+    <dimen name="plan_spacing">20dp</dimen>
+    <dimen name="banner_corner_radius">15dp</dimen>
+    <dimen name="divider_height">1dp</dimen>
+    <dimen name="recycler_item_spacing">8dp</dimen>
+
+</resources>

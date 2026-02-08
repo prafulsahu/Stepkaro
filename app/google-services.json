@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "227831616220",
+    "project_id": "stepkaro-65e07",
+    "storage_bucket": "stepkaro-65e07.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:227831616220:android:22203a885fcec48c365a19",
+        "android_client_info": {
+          "package_name": "com.socialsellers.stepkaro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIxVvP8ALIofXfEE7Jyl6ZaWQMrQxLpNA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
